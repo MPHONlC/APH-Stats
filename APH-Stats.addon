@@ -4,7 +4,7 @@
 ## AddOnVersion: 26120822
 ## Version: 2026.12.08.22.55
 ## Description: |cfa9c1bCharacter, currencies, cosmetics, crafting and more in one window of icon buttons.|r |cCCFF00Usage: /aphstats|r
-## DependsOn: LibAPH>=26120900
+## DependsOn: LibAPH>=26120901
 ## OptionalDependsOn: LibAddonMenu-2.0 LibHarvensAddonSettings LibQuestData
 ## SavedVariables: APHStats_SV APHStats_SectionOrder
 
