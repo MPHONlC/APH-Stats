@@ -1,0 +1,21 @@
+libraries = {
+    "LibAPH",
+}
+
+globals = {
+    "APHStatsCore",
+}
+
+reviewed_id64 = {
+    "UTILS/Events.lua:GetActivePromotionalEventCampaignKey",
+    "UTILS/Events.lua:ShouldPromotionalEventCampaignBeVisible",
+    "UTILS/Events.lua:GetPromotionalEventCampaignInfo",
+    "UTILS/Events.lua:GetSecondsRemainingInPromotionalEventCampaign",
+    "UTILS/Events.lua:GetPromotionalEventCampaignProgress",
+    "UTILS/Events.lua:IsAnyPromotionalEventCampaignRewardClaimable",
+    "UTILS/Events.lua:GetPromotionalEventCampaignActivityInfo",
+    "UTILS/Events.lua:GetPromotionalEventCampaignActivityProgress",
+    "UTILS/Events.lua:TryClaimAllAvailablePromotionalEventCampaignRewards",
+    "UTILS/HirelingMail.lua:GetNextMailId",
+    "UTILS/HirelingMail.lua:GetMailItemInfo",
+}
